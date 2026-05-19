@@ -21,7 +21,6 @@ package.json
 package-lock.json
 node_modules/
 .vibeignore
-README.md
 CODE_EXPLANATION.md
 chrome-extension/
 background.js
