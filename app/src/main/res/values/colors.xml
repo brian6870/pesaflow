@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="green_primary">#FF0D6B4B</color>
+    <color name="green_dark">#FF094D36</color>
+    <color name="green_light">#FF1A8F66</color>
+    <color name="income_green">#FF16A34A</color>
+    <color name="expense_red">#FFDC2626</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="black">#FF000000</color>
+</resources>
